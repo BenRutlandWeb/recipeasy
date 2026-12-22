@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/recipe.json",
+  "title": "Mince pies",
+  "ingredients": [
+    { "name": "plain flour", "quantity": 350, "unit": "g", "description": "And some for dusting" },
+    { "name": "salted butter", "quantity": 75, "unit": "g" },
+    { "name": "lard", "quantity": 75, "unit": "g" },
+    { "name": "mincemeat", "quantity": 400, "unit": "g" },
+    { "name": "granulated sugar", "quantity": 2, "unit": "tbsp" },
+    { "name": "milk", "quantity": 20, "unit": "ml" }
+  ],
+  "methods": [
+    "Put the plain flour in a bowl and add 1cm cubes of the butter and lard. Mix together with your fingertips until the mixture resembles breadcrumbs.",
+    "Pour in tepid water, a little at a time and stir the mixture with a butter knife until it makes a dough. It shouldn't be too wet.",
+    "Gently knead the dough until smooth. Don't over-knead the pastry otherwise it will be tough to roll.",
+    "Roll the pastry flat and use a flanged cutter for the bottoms and a smooth cutter for the tops. The size of cutter depends on the size of your mince pie tray.",
+    "Rub some butter in a mince pie baking tray, lay the pastry bottoms snugly and fill with a teaspoon of mincemeat. Push the pastry tops on neatly.",
+    "Brush a little milk on each pie and sprinkle some granulated sugar over each one. Bake in the oven at around 180ºC for 20 minutes.",
+    "Put the cooked pies on a rack to cool completely before boxing up, or leave to cool slightly and eat warm with double cream. Yum."
+  ],
+  "keywords": ["Dessert", "Baking"],
+  "image": "/recipeasy/mince-pies.webp",
+  "description": "Fill a selection box with these delicious homemade mince pies. One 400g jar of mincemeat makes 24 pies.",
+  "serves": 24,
+  "prepTime": 20,
+  "cookTime": 20
+}
